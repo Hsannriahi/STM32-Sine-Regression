@@ -1,0 +1,14 @@
+Debug/
+Release/
+.settings/
+.ai/
+.metadata/
+*.launch
+*.o
+*.elf
+*.map
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+firmware/Drivers/
+firmware/Middlewares/
